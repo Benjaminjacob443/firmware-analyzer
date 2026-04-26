@@ -1,0 +1,6 @@
+target/
+openwrt.img.gz
+*.img.gz
+*.img
+*.bin
+*.report.json
